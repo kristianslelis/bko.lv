@@ -784,6 +784,7 @@ button.swiper-pagination-bullet {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+  color: #fff;
 }
 
 .box {
@@ -825,6 +826,7 @@ button.swiper-pagination-bullet {
     align-self: center;
     padding: 2rem;
 }
+
 
 @media (max-width: 700px) {
     .box {
