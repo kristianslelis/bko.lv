@@ -829,6 +829,9 @@ button.swiper-pagination-bullet {
 
 
 @media (max-width: 700px) {
+    .news-list {
+  color: #fff;
+}
     .box {
         grid-template-columns: 1fr;
     }
